@@ -25,7 +25,7 @@ import urllib.parse
 import urllib.error
 from datetime import date, timedelta
 
-GRAPH_VERSION = "v21.0"
+GRAPH_VERSION = "v27.0"
 
 TOKEN      = os.environ.get("META_ADS_ACCESS_TOKEN", "").strip()
 ACCOUNT_ID = os.environ.get("META_AD_ACCOUNT_ID", "").strip()

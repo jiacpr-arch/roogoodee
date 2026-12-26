@@ -1,6 +1,6 @@
 const FB_PAGE_ID = process.env.FB_PAGE_ID || ''
 const FB_PAGE_ACCESS_TOKEN = process.env.FB_PAGE_ACCESS_TOKEN || ''
-const GRAPH = 'https://graph.facebook.com/v19.0'
+const GRAPH = 'https://graph.facebook.com/v27.0'
 
 function assertConfig() {
   if (!FB_PAGE_ID || !FB_PAGE_ACCESS_TOKEN) {

@@ -30,7 +30,7 @@ SUPABASE_URL = os.environ["NEXT_PUBLIC_SUPABASE_URL"].rstrip("/")
 SUPABASE_KEY = os.environ["SUPABASE_SECRET"]
 RESEND_KEY = os.environ.get("RESEND_API_KEY", "")
 NOTIFY_EMAIL = os.environ.get("NOTIFY_EMAIL", "team@roogondee.com")
-MODEL = "claude-sonnet-5-5"   # creative writing — upgrade from Haiku
+MODEL = "claude-sonnet-5-6"   # creative writing — upgrade from Haiku
 
 WINDOW_DAYS = 30
 SCRIPTS_PER_RUN = 5

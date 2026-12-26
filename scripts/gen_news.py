@@ -183,7 +183,7 @@ def generate_news(news_type: dict) -> dict | None:
     for attempt in range(3):
         try:
             msg = client.messages.create(
-                model="claude-sonnet-5-5",
+                model="claude-sonnet-5-6",
                 max_tokens=12000,
                 system=SYSTEM_PROMPT,
                 messages=[{"role": "user", "content": user_prompt}],

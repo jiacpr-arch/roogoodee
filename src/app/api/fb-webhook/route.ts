@@ -20,7 +20,7 @@ function verifySignature(rawBody: string, signatureHeader: string | null): boole
 }
 
 async function sendFBMessage(recipientId: string, text: string) {
-  const res = await fetch(`https://graph.facebook.com/v19.0/me/messages?access_token=${FB_PAGE_ACCESS_TOKEN}`, {
+  const res = await fetch(`https://graph.facebook.com/v27.0/me/messages?access_token=${FB_PAGE_ACCESS_TOKEN}`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({

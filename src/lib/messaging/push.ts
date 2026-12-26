@@ -3,7 +3,7 @@ import type { Channel, CrmContact } from '@/lib/crm/types'
 const LINE_TOKEN = process.env.LINE_CHANNEL_ACCESS_TOKEN || ''
 const FB_TOKEN = process.env.FB_PAGE_ACCESS_TOKEN || ''
 const IG_TOKEN = process.env.IG_PAGE_ACCESS_TOKEN || FB_TOKEN
-const GRAPH = 'https://graph.facebook.com/v19.0'
+const GRAPH = 'https://graph.facebook.com/v27.0'
 
 export interface SendResult {
   success: boolean

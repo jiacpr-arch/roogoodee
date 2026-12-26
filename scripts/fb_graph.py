@@ -12,7 +12,7 @@ Env:
   FB_PAGE_ID              จำเป็น
   FB_PAGE_ACCESS_TOKEN    จำเป็น — ต้องเป็น "Page" access token ไม่ใช่ user token
   FB_APP_ID + FB_APP_SECRET   optional — ถ้ามีจะเรียก /debug_token เช็ควันหมดอายุ + scope ให้ด้วย
-  FB_GRAPH_VERSION        optional (default v19.0)
+  FB_GRAPH_VERSION        optional (default v27.0)
 
 รันตรง ๆ เพื่อวินิจฉัย token:
   python scripts/fb_graph.py
@@ -26,7 +26,7 @@ from datetime import datetime, timezone
 
 import requests
 
-GRAPH_VERSION = os.environ.get("FB_GRAPH_VERSION", "v19.0").strip() or "v19.0"
+GRAPH_VERSION = os.environ.get("FB_GRAPH_VERSION", "v27.0").strip() or "v19.0"
 FB_API        = f"https://graph.facebook.com/{GRAPH_VERSION}"
 
 FB_PAGE_ID    = os.environ.get("FB_PAGE_ID", "").strip()

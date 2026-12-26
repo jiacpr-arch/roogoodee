@@ -7,7 +7,7 @@ export function anthropicSonnet(): Anthropic {
   return _client
 }
 
-export const CONTENT_MODEL = 'claude-sonnet-5-5'
+export const CONTENT_MODEL = 'claude-sonnet-5-6'
 
 export type CaptionBundle = {
   headline: string

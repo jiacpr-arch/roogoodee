@@ -464,7 +464,7 @@ Meta Description: {plan.get('meta_desc', '')}
         # routinely exceeds 4k output tokens and gets truncated mid-sentence
         # (which then cascades into <ul> imbalance + missing CTA at end).
         return client.messages.create(
-            model="claude-sonnet-5-5",
+            model="claude-sonnet-5-6",
             max_tokens=16000,
             messages=[{"role": "user", "content": user_prompt}],
             system=system_prompt,

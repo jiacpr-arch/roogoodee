@@ -25,7 +25,7 @@ function verifySignature(rawBody: string, signatureHeader: string | null): boole
 }
 
 async function sendIGMessage(recipientIgsid: string, text: string) {
-  const res = await fetch(`https://graph.facebook.com/v19.0/me/messages?access_token=${IG_PAGE_ACCESS_TOKEN}`, {
+  const res = await fetch(`https://graph.facebook.com/v27.0/me/messages?access_token=${IG_PAGE_ACCESS_TOKEN}`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({

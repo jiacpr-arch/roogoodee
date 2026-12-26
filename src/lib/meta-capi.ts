@@ -15,7 +15,7 @@
 
 import crypto from 'crypto'
 
-const GRAPH_VERSION = 'v21.0'
+const GRAPH_VERSION = 'v27.0'
 
 const PIXEL_ID = process.env.NEXT_PUBLIC_META_PIXEL_ID
 const ACCESS_TOKEN = process.env.META_CAPI_ACCESS_TOKEN

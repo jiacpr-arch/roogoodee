@@ -63,7 +63,7 @@ def consent_url(scopes: tuple[str, ...] = MINT_SCOPES) -> str:
         "scope":         ",".join(scopes),
         "auth_type":     "rerequest",  # บังคับให้แสดงหน้า consent ใหม่แม้เคยกดอนุญาตไปแล้ว
     }
-    return f"https://www.facebook.com/{os.environ.get('FB_GRAPH_VERSION', 'v19.0')}/dialog/oauth?" + \
+    return f"https://www.facebook.com/{os.environ.get('FB_GRAPH_VERSION', 'v27.0')}/dialog/oauth?" + \
         urllib.parse.urlencode(params)
 
 

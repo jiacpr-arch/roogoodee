@@ -6,7 +6,7 @@ Project memory for Roogondee (รู้ก่อนดี) — Next.js telehealt
 - Next.js 14 App Router, React 18, TypeScript, Tailwind
 - Supabase (Postgres + auth + storage)
 - LINE Messaging API (`@roogondee` OA), Facebook Messenger Bot, FB Page autopost
-- Anthropic SDK (Claude Haiku 5.5 `claude-haiku-5-5` for chat bots, Claude Sonnet 5.5 `claude-sonnet-5-5` for content gen) — both think by default; read replies via `responseText()` (`src/lib/chatbot/anthropic.ts`), never `content[0]`, and size `max_tokens` for thinking + Thai. Chat routes run `CHAT_OUTPUT_CONFIG` (effort `low`); `temperature`/`top_p`/`top_k`, `budget_tokens`, assistant prefill and forced `tool_choice` all 400 on these models
+- Anthropic SDK (Claude Haiku 5.5 `claude-haiku-5-5` for chat bots, Claude Sonnet 5.5 `claude-sonnet-5-6` for content gen) — both think by default; read replies via `responseText()` (`src/lib/chatbot/anthropic.ts`), never `content[0]`, and size `max_tokens` for thinking + Thai. Chat routes run `CHAT_OUTPUT_CONFIG` (effort `low`); `temperature`/`top_p`/`top_k`, `budget_tokens`, assistant prefill and forced `tool_choice` all 400 on these models
 - Hosted on Vercel; cron via GitHub Actions
 
 ## Services

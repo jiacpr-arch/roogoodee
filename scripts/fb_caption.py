@@ -139,7 +139,7 @@ Hashtag แนะนำ: {tags}
 
     def _call_claude() -> str:
         msg = client.messages.create(
-            model="claude-sonnet-5-5",
+            model="claude-sonnet-5-6",
             max_tokens=3000,
             messages=[{"role": "user", "content": user_prompt}],
             system=system_prompt,
